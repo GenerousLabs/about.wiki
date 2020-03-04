@@ -1,1 +1,1 @@
-WIP
+GeneroUS Labs is a [slightly different type of company](Company_Structure). We seek to see deployed a censorship resistant, peer to peer, digital communication network. We believe this can be a key element in moving beyond extractive [surveillance capitalism](https://en.wikipedia.org/wiki/Surveillance_capitalism).
