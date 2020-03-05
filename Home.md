@@ -6,7 +6,7 @@ Cooperation.
 
 CouchSurfing pioneered an idea. A million users opened their homes to each other. Airbnb added a business model. Bitcoin introduced cooperation without corporation.
 
-We seek to enable platform based networks using these same principles. Human to human. Directly, without intermediaries.
+We seek to enable platform based networks using these same principles. We believe this is important.
 
 # Mission
 
