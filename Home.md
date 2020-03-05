@@ -1,3 +1,13 @@
+The world is changing. [Brexit](https://en.wikipedia.org/wiki/Brexit), [Trump](https://en.wikipedia.org/wiki/Donald_Trump), China's [Social Credit System](https://en.wikipedia.org/wiki/Social_Credit_System).
+
+We seek to support a different direction.
+
+Cooperation.
+
+CouchSurfing pioneered an idea. A million users opened their homes to each other. Airbnb added a business model. Bitcoin introduced cooperation without corporation.
+
+We seek to enable platform based networks using these same principles. Human to human. Directly, without intermediaries.
+
 # Mission
 
 To make the world a more open, generous place. Bringing about transformational change in the way we interact online. From a centralised, extractive, transactional model, to a decentralised, regenerative, generous model.
