@@ -4,7 +4,7 @@ We seek to support a different direction.
 
 Cooperation.
 
-CouchSurfing pioneered an idea. A million users opened their homes to each other. Airbnb added a business model. Bitcoin introduced cooperation without corporation.
+CouchSurfing [[pioneered an idea|CouchSurfing]]. A million users opened their homes to each other. Airbnb added a [[business model|Airbnb]]. Bitcoin introduced cooperation without corporation.
 
 We seek to enable platform based networks using these same principles. We believe this is important.
 
