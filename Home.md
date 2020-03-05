@@ -6,7 +6,15 @@ Cooperation.
 
 CouchSurfing [[pioneered an idea|CouchSurfing]]. A million users opened their homes to each other. Airbnb added a [[business model|Airbnb]]. Bitcoin introduced [[cooperation without corporation|Bitcoin]].
 
-We seek to enable platform based networks using these same principles. We believe this is important.
+What can we learn from this?
+
+* Human generosity is scalable - CouchSurfing
+* Human to human markets are highly effective - Airbnb
+* Networks can be built on protocols not corporations - Bitcoin
+
+GeneroUS Labs seeks to enable networks combining these paradigms. Human to human cooperation. Balancing sharing with economic transaction. Where the institutions themselves are 100% digital native.
+
+We believe the mission is important. We believe in a future where technology empowers human generosity. We hope you will support us.
 
 # Mission
 
