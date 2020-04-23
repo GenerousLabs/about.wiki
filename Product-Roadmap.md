@@ -1,6 +1,6 @@
 From our initial user testing, the strongest first product is [plans](https://github.com/GenerousLabs/plans).
 
-The concept, put simply, is to make it easy for people to:
+CouchSurfing for digital accounts. The concept, put simply, is to make it easy for people to:
 
 * Share existing accounts between trusted friends
 * Find new accounts to share
