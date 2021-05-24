@@ -3,7 +3,7 @@ Prior art:
 * https://slicingpie.com
 * https://purpose-economy.org/en/
 
-GeneroUS Labs is a steward ownership company. Specifically, this means that decision making is separated from profit extraction. Any investments (in cash or time) are paid back at a capped rate of return. After all investments have been repaid, the company exists to serve its mission.
+Generous Labs is a steward ownership company. Specifically, this means that decision making is separated from profit extraction. Any investments (in cash or time) are paid back at a capped rate of return. After all investments have been repaid, the company exists to serve its mission.
 
 As [Perry Chen](https://en.wikipedia.org/wiki/Perry_Chen) nicely [put it](https://www.americamagazine.org/politics-society/2019/03/22/can-better-corporate-organization-humanize-marketplace-kickstarter):
 
