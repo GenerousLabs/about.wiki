@@ -1,7 +1,6 @@
 Prior art:
 
 * https://slicingpie.com
-* https://steward-ownership.com
 * https://purpose-economy.org/en/
 
 GeneroUS Labs is a steward ownership company. Specifically, this means that decision making is separated from profit extraction. Any investments (in cash or time) are paid back at a capped rate of return. After all investments have been repaid, the company exists to serve its mission.
